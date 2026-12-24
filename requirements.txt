@@ -1,0 +1,6 @@
+# Exact package versions used to reconstruct and verify the analysis.
+numpy==2.0.2
+pandas==2.3.3
+pyarrow==21.0.0
+# Required only for Supplementary Figure S2.
+matplotlib==3.9.4

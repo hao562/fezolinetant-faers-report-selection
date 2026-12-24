@@ -1,0 +1,4 @@
+search_term,include_primary,match_fields,operation
+FEZOLINETANT,1,DRUGNAME or PROD_AI,"Exact match after trimming, collapsing whitespace and uppercasing"
+VEOZAH,1,DRUGNAME or PROD_AI,"Exact match after trimming, collapsing whitespace and uppercasing"
+VEOZA,1,DRUGNAME or PROD_AI,"Exact match after trimming, collapsing whitespace and uppercasing"

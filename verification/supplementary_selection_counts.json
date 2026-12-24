@@ -1,0 +1,38 @@
+{
+  "groups": {
+    "Exposed": {
+      "total": 1814,
+      "recorded_indication": 1804,
+      "selected_S4": 914
+    },
+    "Comparator": {
+      "total": 2012841,
+      "recorded_indication": 1876887,
+      "selected_S4": 3490
+    }
+  },
+  "terms": {
+    "HOT FLUSH": {
+      "Exposed": 381,
+      "Comparator": 688
+    },
+    "MENOPAUSAL SYMPTOMS": {
+      "Exposed": 518,
+      "Comparator": 1209
+    },
+    "MENOPAUSE": {
+      "Exposed": 34,
+      "Comparator": 1727
+    },
+    "NIGHT SWEATS": {
+      "Exposed": 90,
+      "Comparator": 109
+    }
+  },
+  "date_comparison": {
+    "processed_demographics": 4552753,
+    "different_dates": 1355102,
+    "initial_only": 0,
+    "version_only": 259414
+  }
+}

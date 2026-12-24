@@ -1,0 +1,31 @@
+"policy","method","candidate_id","group_name","S0","S1","S2","S3","S4","S5","n_pass"
+"all13","Wald","D06","Dream abnormalities",1,1,1,1,0,1,5
+"all13","Wald","D09","Renal function laboratory abnormalities",1,1,1,1,1,1,6
+"all13","Wald","D05","Palpitations",1,1,1,1,0,1,5
+"all13","Wald","D02","Insomnia",1,1,1,1,1,1,6
+"all13","Wald","D07","Brain fog",1,1,1,1,0,1,5
+"all13","Wald","D08","Vertigo",1,1,1,1,0,1,5
+"all13","Wald","D10","Postmenopausal haemorrhage",1,1,1,1,0,1,5
+"all13","Wald","D01","Headache and head discomfort",1,1,1,1,0,1,5
+"all13","Wald","D03","Abdominal pain",1,1,1,1,1,1,6
+"all13","Wald","D04","Back pain",1,1,1,1,1,1,6
+"all13","Wald","D12","Low density lipoprotein increased",1,1,1,1,0,1,5
+"all13","Wald","D15","Blood potassium increased",1,0,1,0,1,0,3
+"all13","Wald","D13","Impaired driving ability",1,1,1,1,0,1,5
+"all13","Wald","D14","Flank pain",1,1,1,1,1,1,6
+"all13","Wald","D11","Libido decreased",1,1,1,1,0,1,5
+"all13","Exact","D06","Dream abnormalities",1,1,1,1,0,1,5
+"all13","Exact","D09","Renal function laboratory abnormalities",1,1,1,1,1,1,6
+"all13","Exact","D05","Palpitations",1,1,1,1,0,0,4
+"all13","Exact","D02","Insomnia",1,1,1,1,1,1,6
+"all13","Exact","D07","Brain fog",1,1,1,1,0,1,5
+"all13","Exact","D08","Vertigo",1,1,1,1,0,1,5
+"all13","Exact","D10","Postmenopausal haemorrhage",1,1,1,1,0,1,5
+"all13","Exact","D01","Headache and head discomfort",1,1,1,1,0,1,5
+"all13","Exact","D03","Abdominal pain",1,1,1,1,1,1,6
+"all13","Exact","D04","Back pain",1,1,1,1,1,1,6
+"all13","Exact","D12","Low density lipoprotein increased",0,0,0,1,0,0,1
+"all13","Exact","D15","Blood potassium increased",0,0,0,0,0,0,0
+"all13","Exact","D13","Impaired driving ability",0,0,0,0,0,0,0
+"all13","Exact","D14","Flank pain",0,0,0,0,1,0,1
+"all13","Exact","D11","Libido decreased",1,1,1,1,0,1,5

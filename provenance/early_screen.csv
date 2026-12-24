@@ -1,0 +1,24 @@
+pt_name,early_exposed_with_pt,early_comparator_with_pt,grouping_decision,candidate_id,group_name,exclusion_reason
+Abnormal dreams,6,1300,Included,D06,Dream abnormalities,
+Nightmare,14,2365,Included,D06,Dream abnormalities,
+Blood creatinine increased,9,4569,Included,D09,Renal function laboratory abnormalities,
+Glomerular filtration rate decreased,6,1646,Included,D09,Renal function laboratory abnormalities,
+Palpitations,19,13433,Included,D05,Palpitations,
+Insomnia,79,24640,Included,D02,Insomnia,
+Brain fog,14,7289,Included,D07,Brain fog,
+Vertigo,12,6286,Included,D08,Vertigo,
+Postmenopausal haemorrhage,4,569,Included,D10,Postmenopausal haemorrhage,
+Head discomfort,8,2433,Included,D01,Headache and head discomfort,
+Headache,93,72793,Included,D01,Headache and head discomfort,
+Abdominal pain,58,25834,Included,D03,Abdominal pain,
+Abdominal pain upper,37,24770,Included,D03,Abdominal pain,
+Back pain,38,24725,Included,D04,Back pain,
+Low density lipoprotein increased,3,785,Included,D12,Low density lipoprotein increased,
+Blood potassium increased,3,1107,Included,D15,Blood potassium increased,
+Impaired driving ability,3,811,Included,D13,Impaired driving ability,
+Flank pain,3,981,Included,D14,Flank pain,
+Libido decreased,3,462,Included,D11,Libido decreased,
+Feeling abnormal,26,20048,Excluded,,,Nonspecific symptom
+Hot flush,86,6441,Excluded,,,Treated condition or treatment target
+Menopausal symptoms,7,432,Excluded,,,Treated condition or treatment target
+Night sweats,31,4288,Excluded,,,Treated condition or treatment target

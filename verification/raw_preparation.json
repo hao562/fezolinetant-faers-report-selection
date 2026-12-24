@@ -1,0 +1,45 @@
+{
+  "demographic_rows_read": 5298285,
+  "baseline_retained": 4209337,
+  "update_rows": 422459,
+  "duplicate_or_earlier_versions_at_update": 55454,
+  "deletions_unique_within_quarter": {
+    "DELETE23Q2.TXT": 5581,
+    "DELETE23Q3.TXT": 5433,
+    "DELETE23Q4.TXT": 2940,
+    "DELETE24Q1.TXT": 4530,
+    "DELETE24Q2.TXT": 5409,
+    "DELETE24Q3.TXT": 4969,
+    "DELETE24Q4.TXT": 4661,
+    "DELETE25Q1.TXT": 5732,
+    "DELETE25Q2.TXT": 6371,
+    "DELETE25Q3.TXT": 4947,
+    "DELETE25Q4.TXT": 4497,
+    "DELETE26Q1.TXT": 6135,
+    "DELETE26Q2.TXT": 4217
+  },
+  "deletions_matched_within_quarter": {
+    "DELETE23Q2.TXT": 0,
+    "DELETE23Q3.TXT": 739,
+    "DELETE23Q4.TXT": 724,
+    "DELETE24Q1.TXT": 1423,
+    "DELETE24Q2.TXT": 1417,
+    "DELETE24Q3.TXT": 1613,
+    "DELETE24Q4.TXT": 2186,
+    "DELETE25Q1.TXT": 3095,
+    "DELETE25Q2.TXT": 3298,
+    "DELETE25Q3.TXT": 1858,
+    "DELETE25Q4.TXT": 2263,
+    "DELETE26Q1.TXT": 3249,
+    "DELETE26Q2.TXT": 1792
+  },
+  "policy": "union of 13 quarterly lists",
+  "withdrawal_file_cases": 65178,
+  "withdrawals_in_source": 23589,
+  "retained_rows": {
+    "DEMO": 4552753,
+    "DRUG": 18142743,
+    "REAC": 14260794,
+    "INDI": 12045897
+  }
+}

@@ -1,0 +1,20 @@
+global_freeze_order,candidate_id,pt_order_within_domain,pt_name
+1,D06,1,Abnormal dreams
+1,D06,2,Nightmare
+2,D09,1,Blood creatinine increased
+2,D09,2,Glomerular filtration rate decreased
+3,D05,1,Palpitations
+4,D02,1,Insomnia
+5,D07,1,Brain fog
+6,D08,1,Vertigo
+7,D10,1,Postmenopausal haemorrhage
+8,D01,1,Head discomfort
+8,D01,2,Headache
+9,D03,1,Abdominal pain
+9,D03,2,Abdominal pain upper
+10,D04,1,Back pain
+11,D12,1,Low density lipoprotein increased
+12,D15,1,Blood potassium increased
+13,D13,1,Impaired driving ability
+14,D14,1,Flank pain
+15,D11,1,Libido decreased

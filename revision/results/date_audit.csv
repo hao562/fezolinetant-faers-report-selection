@@ -1,0 +1,3 @@
+group,S0,S5,shared,S0_only,S5_only,S5_only_initial_before_start,S5_only_initial_missing,S5_only_initial_invalid,S5_only_initial_after_end,S0_only_version_before_start,S0_only_version_missing,S0_only_version_invalid,S0_only_version_after_end,early_initial,early_version_before_alert,early_version_on_or_after_alert,early_version_missing_or_invalid
+Exposed,1814,1814,1814,0,0,0,0,0,0,0,0,0,0,654,601,53,0
+Comparator,2012841,2155690,2012841,0,142849,142849,0,0,0,0,0,0,0,861099,797179,63920,0

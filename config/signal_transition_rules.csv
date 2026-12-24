@@ -1,0 +1,10 @@
+rule_order,s0_state,comparison_state,transition_class,interpretation_boundary
+1,positive,positive,retained_positive,descriptor retained under the comparison specification
+2,positive,not_observed,lost_absent_from_spec_universe,PT absent from both groups after the specification restriction
+3,positive,zero_exposed,lost_zero_exposed_case,no exposed report with the PT under the comparison specification
+4,positive,insufficient_exposed_cases,lost_case_threshold,one or two exposed reports; minimum-case rule not met
+5,positive,estimate_not_above_one,lost_direction_threshold,at least three exposed reports but point estimate is at or below one
+6,positive,interval_crosses_one,lost_interval_threshold,at least three exposed reports and point estimate above one but lower 95 percent limit at or below one
+7,not_positive,positive,gained_positive,descriptor appears only under the comparison specification
+8,not_positive,not_positive,nonpositive_both,no positive descriptor in either specification
+9,any,qc_error,qc_stop,unclassified state is a validation failure and stops release

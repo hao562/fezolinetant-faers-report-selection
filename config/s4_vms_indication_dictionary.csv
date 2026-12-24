@@ -1,0 +1,7 @@
+normalized_indi_pt,final_decision,matching_scope,rationale
+HOT FLUSH,include,exact_normalized_report_level_match,direct vasomotor symptom term
+MENOPAUSAL SYMPTOMS,include,exact_normalized_report_level_match,menopause symptom context
+MENOPAUSE,include,exact_normalized_report_level_match,menopause clinical context
+NIGHT SWEATS,include,exact_normalized_report_level_match,vasomotor symptom term
+ALL OTHER OBSERVED TERMS,exclude,no_match,not among the four confirmed exact terms
+VASOMOTOR RHINITIS,exclude_explicit,no_match,clinically unrelated to menopausal vasomotor symptoms

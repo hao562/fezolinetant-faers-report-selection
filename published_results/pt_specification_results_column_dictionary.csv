@@ -1,0 +1,26 @@
+column_name,data_type,definition,interpretation_boundary
+analysis_id,string,Analysis identifier for the 13-quarter deletion policy,Provenance only
+plan_id,string,Revision identifier for applying the fixed S0 to S5 definitions,Provenance only
+specification_id,string,Specification code S0-S5,Does not rank clinical validity
+specification_label,string,Human-readable frozen specification label,Does not define a clinical cohort
+pt_name,string,Normalized nonempty source-coded FAERS preferred-term string,Not a clinically adjudicated diagnosis
+analysis_stratum,string,PT category assigned by the frozen matching rules. clinical_ae denotes all remaining PTs after the dictionary exclusions,Not a set of confirmed adverse reactions
+classification_rule,string,Frozen rule that assigned the PT stratum,Rules were not changed after result inspection
+novel_candidate_eligible,integer,Frozen parent-workflow computational indicator retained for provenance,No new candidate selection or novelty assessment in this study
+classification_note,string,Text explanation of the frozen stratum assignment,Not clinical adjudication
+pt_in_specification_universe,integer,1 if the PT was observed in at least one included report for that specification,0 means not observed in that reporting universe
+a_exposed_with_pt,integer,Included target reports containing the PT,Report count not patient incidence
+c_comparator_with_pt,integer,Included clean comparator reports containing the PT,Report count not population risk
+exposed_reports,integer,Total included target reports in the specification,No treated-population denominator
+comparator_reports,integer,Total included clean comparator reports in the specification,Reporting background not verified unexposed controls
+b_exposed_without_pt,integer,Included target reports without the PT,Derived 2x2 cell
+d_comparator_without_pt,integer,Included clean comparator reports without the PT,Derived 2x2 cell
+exposed_report_pct,number,Percentage of included target reports containing the PT,Reporting proportion not incidence
+comparator_report_pct,number,Percentage of included comparator reports containing the PT,Reporting proportion not population prevalence
+ROR,number,Reporting odds ratio calculated from the report-level 2x2 table,Reporting disproportionality only
+ROR_95CI_lower,number,Lower limit of the two-sided 95% confidence interval for ROR,Not a causal confidence interval
+ROR_95CI_upper,number,Upper limit of the two-sided 95% confidence interval for ROR,Wide intervals indicate imprecision
+continuity_corrected,binary flag,1 when 0.5 was added to all four cells because any cell was zero,Correction does not increase evidential certainty
+signal,binary flag,1 when a was at least 3 and the lower 95% confidence limit exceeded 1,Operational reporting-descriptor state not a confirmed safety signal
+threshold_state,string,Ordered screening state or positive when both screening criteria are met,Descriptive rather than a formal interaction result
+interpretation_boundary,string,Row-level reminder of the allowed reporting interpretation,Applies to every estimate and threshold state

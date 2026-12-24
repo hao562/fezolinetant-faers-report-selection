@@ -1,0 +1,16 @@
+global_freeze_order,candidate_id,candidate_domain,frozen_role,component_pts,n_component_pts,confirmation_date
+1,D06,Dream abnormalities,anchor,Abnormal dreams; Nightmare,2,2026-08-27
+2,D09,Renal function laboratory abnormalities,anchor,Blood creatinine increased; Glomerular filtration rate decreased,2,2026-08-27
+3,D05,Palpitations,anchor,Palpitations,1,2026-08-27
+4,D02,Insomnia,positive_control,Insomnia,1,2026-08-27
+5,D07,Brain fog,reserve,Brain fog,1,2026-08-27
+6,D08,Vertigo,reserve,Vertigo,1,2026-08-27
+7,D10,Postmenopausal haemorrhage,reserve,Postmenopausal haemorrhage,1,2026-08-27
+8,D01,Headache and head discomfort,supplement,Head discomfort; Headache,2,2026-08-27
+9,D03,Abdominal pain,supplement,Abdominal pain; Abdominal pain upper,2,2026-08-27
+10,D04,Back pain,supplement,Back pain,1,2026-08-27
+11,D12,Low density lipoprotein increased,supplement,Low density lipoprotein increased,1,2026-08-27
+12,D15,Blood potassium increased,supplement,Blood potassium increased,1,2026-08-27
+13,D13,Impaired driving ability,supplement,Impaired driving ability,1,2026-08-27
+14,D14,Flank pain,supplement,Flank pain,1,2026-08-27
+15,D11,Libido decreased,supplement,Libido decreased,1,2026-08-27

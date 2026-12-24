@@ -1,0 +1,7 @@
+specification_id,specification_label,exposed_reports,comparator_reports,total_reports,exposed_reports_with_at_least_one_PT,comparator_reports_with_at_least_one_PT,exposed_reports_without_PT,comparator_reports_without_PT,report_PT_pairs,PT_universe_count
+S0,corrected_reference,1814,2012841,2014655,1814,2012841,0,0,6322874,16871
+S1,all_sexes,1924,4142504,4144428,1924,4142504,0,0,12005565,19610
+S2,primary_suspect_only,1798,2012841,2014639,1798,2012841,0,0,6322833,16871
+S3,any_target_role,1981,2012841,2014822,1981,2012841,0,0,6323636,16873
+S4,vms_menopause_background,914,3490,4404,914,3490,0,0,16523,1787
+S5,legacy_fda_receipt_date,1814,2155690,2157504,1814,2155690,0,0,7268057,17289

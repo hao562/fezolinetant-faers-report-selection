@@ -1,0 +1,145 @@
+{
+  "all_checks_passed": true,
+  "PT_rows": 118794,
+  "PT_strings": 19799,
+  "primary_union": 48,
+  "primary_lists": {
+    "S0": 26,
+    "S1": 31,
+    "S2": 25,
+    "S3": 37,
+    "S4": 16,
+    "S5": 24
+  },
+  "group_and_component_rows": 204,
+  "jaccard_with_S0": {
+    "primary": {
+      "S1": 0.78125,
+      "S2": 0.9615384615384616,
+      "S3": 0.6578947368421053,
+      "S4": 0.3125,
+      "S5": 0.9230769230769231
+    },
+    "primary_plus_hepatic": {
+      "S1": 0.8679245283018868,
+      "S2": 0.9583333333333334,
+      "S3": 0.7627118644067796,
+      "S4": 0.509090909090909,
+      "S5": 0.9361702127659575
+    },
+    "all": {
+      "S1": 0.8888888888888888,
+      "S2": 0.9655172413793104,
+      "S3": 0.782608695652174,
+      "S4": 0.48484848484848486,
+      "S5": 0.9298245614035088
+    }
+  },
+  "screening_counts": {
+    "S0": {
+      "observed": 16871,
+      "all_ge_3": 186,
+      "all_pass": 57,
+      "primary_ge_3": 146,
+      "primary_pass": 26
+    },
+    "S1": {
+      "observed": 19610,
+      "all_ge_3": 190,
+      "all_pass": 62,
+      "primary_ge_3": 149,
+      "primary_pass": 31
+    },
+    "S2": {
+      "observed": 16871,
+      "all_ge_3": 186,
+      "all_pass": 57,
+      "primary_ge_3": 146,
+      "primary_pass": 25
+    },
+    "S3": {
+      "observed": 16873,
+      "all_ge_3": 240,
+      "all_pass": 66,
+      "primary_ge_3": 196,
+      "primary_pass": 37
+    },
+    "S4": {
+      "observed": 1787,
+      "all_ge_3": 146,
+      "all_pass": 41,
+      "primary_ge_3": 108,
+      "primary_pass": 16
+    },
+    "S5": {
+      "observed": 17289,
+      "all_ge_3": 186,
+      "all_pass": 53,
+      "primary_ge_3": 146,
+      "primary_pass": 24
+    }
+  },
+  "primary_transitions": {
+    "in_S0_absent_from_S1": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 1
+    },
+    "in_S1_absent_from_S0": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 6
+    },
+    "in_S0_absent_from_S2": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 1
+    },
+    "in_S2_absent_from_S0": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 0
+    },
+    "in_S0_absent_from_S3": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 1
+    },
+    "in_S3_absent_from_S0": {
+      "unobserved": 0,
+      "fewer_than_3": 9,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 3
+    },
+    "in_S0_absent_from_S4": {
+      "unobserved": 0,
+      "fewer_than_3": 3,
+      "ROR_le_1": 5,
+      "lower_limit_le_1": 8
+    },
+    "in_S4_absent_from_S0": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 6
+    },
+    "in_S0_absent_from_S5": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 2
+    },
+    "in_S5_absent_from_S0": {
+      "unobserved": 0,
+      "fewer_than_3": 0,
+      "ROR_le_1": 0,
+      "lower_limit_le_1": 0
+    }
+  },
+  "manifest_entries_checked": "Manifest absent. Checked data only."
+}

@@ -1,0 +1,120 @@
+analysis_id: FEZO_2026Q2_ALL13
+plan_version: REV02_ALL13
+status: retained_report_selection_rules
+main_deletions: union_of_13_quarterly_CASEID_lists
+
+frozen_inputs:
+  drug_dictionary:
+    path: dictionaries/drug_dictionary.csv
+    sha256: be00df3b9a1e347b1241f4f37a931d6132519504e0de6502ebab202d738d4838
+  pt_classification_rules:
+    path: dictionaries/full_spectrum_pt_classification_rules.csv
+    sha256: ceccfb038d4f7c058598c7c273b5fa62f51ae6d443106b03b6b0012e203bb58f
+
+common_rules:
+  source_partitions: 2023Q2-2026Q2
+  date_start_inclusive: 2023-05-12
+  date_end_inclusive: 2026-06-30
+  target_terms: [FEZOLINETANT, VEOZAH, VEOZA]
+  report_grain: PRIMARYID
+  reaction_grain: [PRIMARYID, exact_normalized_PT]
+  pt_normalization: trim_and_collapse_whitespace_preserve_source_case
+  clean_comparator: no_target_match_in_any_drug_role
+  no_pt_report_handling: retain_in_report_denominator_when_membership_eligible
+
+specifications:
+  S0:
+    label: corrected_reference
+    one_change_from_S0: none
+    date_field: INIT_FDA_DT
+    sex_rule: female_F_or_FEMALE
+    exposed_role_rule: PS_or_SS
+    comparator_rule: clean_comparator
+    background_rule: none
+  S1:
+    label: all_sexes
+    one_change_from_S0: remove_sex_restriction
+    date_field: INIT_FDA_DT
+    sex_rule: unrestricted_including_missing_or_unknown
+    exposed_role_rule: PS_or_SS
+    comparator_rule: clean_comparator
+    background_rule: none
+  S2:
+    label: primary_suspect_only
+    one_change_from_S0: exposure_role_PS_only
+    date_field: INIT_FDA_DT
+    sex_rule: female_F_or_FEMALE
+    exposed_role_rule: PS_only
+    non_PS_target_reports: exclude_from_both_groups
+    comparator_rule: clean_comparator
+    background_rule: none
+  S3:
+    label: any_target_role
+    one_change_from_S0: exposure_role_any
+    date_field: INIT_FDA_DT
+    sex_rule: female_F_or_FEMALE
+    exposed_role_rule: any_recorded_or_missing_role_when_target_name_matches
+    comparator_rule: clean_comparator
+    background_rule: none
+  S4:
+    label: vms_menopause_background
+    one_change_from_S0: symmetric_clinical_background
+    date_field: INIT_FDA_DT
+    sex_rule: female_F_or_FEMALE
+    exposed_role_rule: PS_or_SS
+    comparator_rule: clean_comparator
+    background_rule: exact_report_level_INDI_match
+    exact_indi_terms: [HOT FLUSH, MENOPAUSAL SYMPTOMS, MENOPAUSE, NIGHT SWEATS]
+  S5:
+    label: legacy_fda_receipt_date
+    one_change_from_S0: date_field_FDA_DT
+    date_field: FDA_DT
+    sex_rule: female_F_or_FEMALE
+    exposed_role_rule: PS_or_SS
+    comparator_rule: clean_comparator
+    background_rule: none
+
+pt_universe_rule:
+  per_specification: independently_enumerate_all_nonempty_PTs_in_included_reports
+  master_comparison_universe: union_of_S0_through_S5_PT_sets
+  absent_in_specification: record_not_observed_and_leave_effect_estimate_missing
+  do_not_restrict_other_specifications_to_S0_PT_names: true
+
+statistical_rule:
+  effect_measure: reporting_odds_ratio
+  cells: {a: exposed_with_PT, b: exposed_without_PT, c: comparator_with_PT, d: comparator_without_PT}
+  formula: (a_times_d)/(b_times_c)
+  confidence_interval: two_sided_95_percent_log_scale
+  standard_error: sqrt(1/a_plus_1/b_plus_1/c_plus_1/d)
+  continuity_correction: add_0.5_to_all_four_cells_only_when_any_cell_is_zero
+  positive_descriptor: exposed_PT_reports_at_least_3_and_lower_95CI_greater_than_1
+  p_values: not_planned
+  multiplicity_adjustment: not_used_exploratory_signal_screen_with_complete_reporting
+  formal_interaction_tests_between_specifications: not_planned_due_overlapping_report_universes
+
+analysis_layers:
+  primary: complete_PT_level_clinical_AE_signal_sets
+  separate_strata: [special_situations, hepatotoxicity_label_control]
+  secondary_context: fixed_15_domains_and_19_exact_PT_components_nonretroactive
+
+comparison_outputs:
+  signal_set_counts: by_specification_and_analysis_stratum
+  pairwise_jaccard: clinical_AE_positive_sets_only
+  jaccard_formula: intersection_size_divided_by_union_size
+  jaccard_when_both_sets_empty: not_applicable_missing
+  status_matrix: master_union_of_PTs_positive_in_at_least_one_specification
+  stability_labels:
+    invariant_positive: 6_of_6
+    near_invariant_positive: 5_of_6
+    variable_positive: 2_to_4_of_6
+    specification_specific_positive: 1_of_6
+  stability_labels_are_descriptive_only: true
+  transition_reference: S0
+  transition_rules_file: config/signal_transition_rules.csv
+  transition_wildcards:
+    not_positive: [not_observed, zero_exposed, insufficient_exposed_cases, estimate_not_above_one, interval_crosses_one]
+    any: all_valid_states
+  transition_rule_order: ascending_rule_order_first_match
+  unmatched_transition: qc_stop
+  no_cross_specification_pooling: true
+  no_claim_of_statistically_significant_difference_between_RORs: true

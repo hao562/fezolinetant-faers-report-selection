@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this version of the software if you use the code or accompanying materials."
+type: software
+title: "Fezolinetant in FAERS: Analysis code for the sensitivity of preferred term lists to report-selection rules"
+version: "1.0.0"
+authors:
+  - given-names: Yinping
+    family-names: Liu
+  - given-names: Lingfang
+    family-names: Dong
+  - given-names: Yan
+    family-names: Wang
+  - given-names: Shujuan
+    family-names: Zhao
+license: MIT
+abstract: "Python and R code for comparing six report-selection rules (S0–S5) in a disproportionality analysis of fezolinetant in the FDA Adverse Event Reporting System (FAERS), 2023Q2–2026Q2. The archive includes analysis specifications, aggregate results and verification scripts. The MIT License applies to code. The authors’ documentation and original aggregate materials are licensed under CC BY 4.0. Third-party rights are unaffected."
+keywords:
+  - fezolinetant
+  - FAERS
+  - pharmacovigilance
+  - reporting odds ratio
+  - disproportionality analysis
+  - sensitivity analysis

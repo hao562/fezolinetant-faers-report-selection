@@ -1,0 +1,4 @@
+selection,exposed,comparator,observed,all_ge_3,all_pass,primary_ge_3,list_size,shared,union,lost,added,jaccard,lost_not_observed,lost_exposed_lt_3,lost_ROR_le_1,lost_lower_limit_le_1,added_not_observed,added_exposed_lt_3,added_ROR_le_1,added_lower_limit_le_1
+S0,1814,2012841,16871,186,57,146,26,26,26,0,0,1.0,0,0,0,0,0,0,0,0
+S4,914,3490,1787,146,41,108,16,10,32,16,6,0.3125,0,3,5,8,0,0,0,6
+Early,654,861099,14008,84,30,68,21,14,33,12,7,0.42424242424242425,0,8,0,4,0,0,0,7

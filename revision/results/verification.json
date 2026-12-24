@@ -1,0 +1,26 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "pyarrow": "21.0.0",
+  "sqlite": "3.51.0",
+  "seed": 20261217,
+  "generator": "PCG64",
+  "draws": 1000,
+  "below_S4": 16,
+  "tied_S4": 0,
+  "below_or_equal_S4": 16,
+  "fraction_at_or_below_S4": 0.016,
+  "comparison": "Exact cross-products vs 10/32",
+  "percentile_method": "linear",
+  "S0_S4_counts_and_status_match": true,
+  "selection_and_list_identities": true,
+  "independent_scalar_checks": [
+    1,
+    2,
+    250,
+    500,
+    750,
+    1000
+  ]
+}
